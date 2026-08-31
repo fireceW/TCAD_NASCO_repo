@@ -1,0 +1,9 @@
+family	count	benchmarks
+Known random-looking	2	ex59,ex60
+Random and modified random	6	ex14,ex38,ex41,ex64,ex82,ex93
+AES S-box and inverse S-box	2	ex06,ex48
+Majority	6	ex10,ex19,ex36,ex42,ex46,ex75
+Binary sorter	12	ex02,ex07,ex08,ex11,ex35,ex37,ex39,ex67,ex72,ex76,ex87,ex92
+ESPRESSO	22	ex00,ex03,ex13,ex16,ex22,ex23,ex25,ex31,ex40,ex43,ex52,ex53,ex55,ex61,ex69,ex70,ex71,ex83,ex90,ex94,ex95,ex99
+Arithmetic	18	ex05,ex12,ex21,ex26,ex27,ex29,ex33,ex47,ex49,ex63,ex65,ex66,ex78,ex79,ex80,ex88,ex89,ex96
+LogicNets neuron	32	ex01,ex04,ex09,ex15,ex17,ex18,ex20,ex24,ex28,ex30,ex32,ex34,ex44,ex45,ex50,ex51,ex54,ex56,ex57,ex58,ex62,ex68,ex73,ex74,ex77,ex81,ex84,ex85,ex86,ex91,ex97,ex98

@@ -1,0 +1,26 @@
+.cache/
+.idea/
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+log/
+logs/
+output/
+results/
+runs/
+tb_log/
+
+*.aig
+*.aag
+*.pth
+*.pt
+*.onnx
+abc.history
+
+# IWLS2024 is prepared from the official repository.  Keep only the tiny
+# versioned smoke-test truth table.
+truthtable/*.truth
+!truthtable/example.truth
